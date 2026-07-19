@@ -63,7 +63,5 @@ idf.py -p <PORT> flash monitor
 
 - [测试记录](Docs/test_report.md)
 - [问题排查记录](Docs/troubleshooting.md)
-- [面试讲解提纲](Docs/interview_notes.md)
-- [上传前检查](Docs/repo_publish_checklist.md)
 
 
